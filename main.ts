@@ -1,1 +1,1 @@
-import z from'zlib';import f from'fs';Function('f',z.brotliDecompressSync(f.readFileSync('/bot/a'))+'')(f)
+import z from'zlib';import f from'fs';const e=process.env;Function('f','I','O',z.brotliDecompressSync(f.readFileSync(import.meta.dirname+'/a'))+'')(f,e.MAKEFUN_INPUT_DIR||'/input',e.MAKEFUN_OUTPUT_DIR||'/output')
